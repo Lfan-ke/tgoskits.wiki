@@ -12,7 +12,7 @@ StarryOS / tgoskits 这条线的周报。周报原先发在 rcore-os/tgoskits#15
 
 ## 博客笔记
 
-- [实习总结报告](https://rcore-os.cn/blog/2026/10/04/Leo%20Cheng%EF%BC%9A26.07-10%20%E5%AE%9E%E4%B9%A0%E6%80%BB%E7%BB%93%E6%8A%A5%E5%91%8A/)
+- [实习总结报告](https://rcore-os.cn/blog/2026/10/11/Leo%20Cheng%EF%BC%9A26.07-10%20%E5%AE%9E%E4%B9%A0%E6%80%BB%E7%BB%93%E6%8A%A5%E5%91%8A/)
 - [对照 Linux 评估 StarryOS 子系统与浏览器启动](https://rcore-os.cn/blog/2026/10/07/Leo%20Cheng%EF%BC%9A%E5%AF%B9%E7%85%A7%20Linux%20%E8%AF%84%E4%BC%B0%20StarryOS%20%E5%AD%90%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%B5%8F%E8%A7%88%E5%99%A8%E5%90%AF%E5%8A%A8/)
 - [三种 ABI 的系统调用与加载器](https://rcore-os.cn/blog/2026/10/10/Leo%20Cheng%EF%BC%9A%E4%B8%89%E7%A7%8D%20ABI%20%E7%9A%84%E7%B3%BB%E7%BB%9F%E8%B0%83%E7%94%A8%E4%B8%8E%E5%8A%A0%E8%BD%BD%E5%99%A8/)
 
